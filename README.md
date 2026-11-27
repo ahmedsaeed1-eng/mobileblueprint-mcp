@@ -154,10 +154,11 @@ They must be integrated, compiled, rendered and tested in your own project.
 ## Testing
 
 ```bash
+npm run check
 npm test
 ```
 
-The release passed six Node tests, including 432 deterministic combinations,
+The current source passed seven Node tests, including 432 deterministic combinations,
 touch targets/focus order, contrast checks and static snippet generation.
 The integration test uses the official MCP SDK client to invoke all tools
 via stdio, including invalid-input checks and equality of text/structured
