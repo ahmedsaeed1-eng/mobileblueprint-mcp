@@ -1,13 +1,38 @@
 {
-  "name":"mobileblueprint-mcp",
-  "version":"0.1.0",
-  "description":"Deterministic accessible mobile UI specifications and static Flutter / React Native starter components.",
-  "type":"module",
-  "bin":{"mobileblueprint-mcp":"src/server.js"},
-  "files":["src/","README.md","LICENSE","THIRD_PARTY.md","assets/"],
-  "scripts":{"start":"node src/server.js","test":"node --test"},
-  "engines":{"node":">=20"},
-  "license":"MIT",
-  "author":"Ahmed Saeed",
-  "dependencies":{"@modelcontextprotocol/sdk":"1.32.2","zod":"3.25.76"}
+  "name": "mobileblueprint-mcp",
+  "version": "0.1.0",
+  "description": "Deterministic accessible mobile UI specifications and static Flutter / React Native starter components.",
+  "type": "module",
+  "bin": {
+    "mobileblueprint-mcp": "src/server.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY.md",
+    "assets/"
+  ],
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "check": "node --check src/server.js && node --check src/patterns.js && node --check src/snippets.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Ahmed Saeed",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "3.25.76"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahmedsaeed1-eng/mobileblueprint-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ahmedsaeed1-eng/mobileblueprint-mcp/issues"
+  },
+  "homepage": "https://github.com/ahmedsaeed1-eng/mobileblueprint-mcp#readme"
 }
