@@ -5,6 +5,8 @@
 **Release 0.1.0** • MIT • Node.js 20+ • 9 screen patterns  
 Flutter and React Native static starters • English / Arabic • LTR / RTL
 
+[![GitHub stars](https://img.shields.io/github/stars/ahmedsaeed1-eng/mobileblueprint-mcp?style=flat&logo=github&label=Stars)](https://github.com/ahmedsaeed1-eng/mobileblueprint-mcp/stargazers)
+
 MobileBlueprint MCP is a lightweight local MCP server for developers and UI
 designers who need structured mobile screen requirements before implementing a
 real application. It returns original, deterministic layouts with clear
