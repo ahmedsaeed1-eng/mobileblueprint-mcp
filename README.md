@@ -1,31 +1,21 @@
-<div align="center">
-  <img src="assets/logo.svg" width="136" height="136" alt="MobileBlueprint logo" />
-  <h1>MobileBlueprint MCP</h1>
-  <p><strong>Design the mobile screen before you write the screen.</strong></p>
-  <p>Deterministic mobile UI blueprints, accessibility guidelines and static starter components.</p>
-  <p>
-    <a href="package.json"><img src="https://img.shields.io/badge/version-0.1.0-2563eb?style=flat-square" alt="Version 0.1.0"/></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-238636?style=flat-square" alt="MIT license"/></a>
-    <a href="package.json"><img src="https://img.shields.io/badge/Node.js-20%2B-43853d?logo=nodedotjs&amp;logoColor=white&amp;style=flat-square" alt="Node.js 20 or newer"/></a>
-    <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/protocol-MCP-7c3aed?style=flat-square" alt="MCP"/></a>
-    <a href="#design-patterns"><img src="https://img.shields.io/badge/patterns-9-164E91?style=flat-square" alt="9 built-in patterns"/></a>
-    <a href="#localization-and-accessibility"><img src="https://img.shields.io/badge/RTL%20%7C%20LTR-0f766e?style=flat-square" alt="RTL and LTR"/></a>
-  </p>
-  <p>
-    <a href="#quick-start"><img src="https://img.shields.io/badge/QUICK_START-6d28d9?style=for-the-badge" alt="Quick start"/></a>
-    <a href="#tools"><img src="https://img.shields.io/badge/MCP_TOOLS-2563eb?style=for-the-badge" alt="MCP tools"/></a>
-    <a href="#testing"><img src="https://img.shields.io/badge/TESTING-059669?style=for-the-badge" alt="Testing"/></a>
-  </p>
-  <p><a href="#quick-start">Installation</a> · <a href="#tools">Tools</a> · <a href="#design-patterns">Patterns</a> · <a href="#example">Example</a> · <a href="#testing">Testing</a></p>
-</div>
+<p align="center"><img src="assets/logo.svg" width="100" height="100" alt="MobileBlueprint MCP symbol"/></p>
+<h1 align="center">MobileBlueprint MCP</h1>
+<p align="center"><em>A mobile design specification library, available through MCP.</em></p>
 
----
+**Release 0.1.0** • MIT • Node.js 20+ • 9 screen patterns  
+Flutter and React Native static starters • English / Arabic • LTR / RTL
 
 MobileBlueprint MCP is a lightweight local MCP server for developers and UI
 designers who need structured mobile screen requirements before implementing a
 real application. It returns original, deterministic layouts with clear
 component roles, dimensions, design tokens and localization. It does not
 generate entire apps, edit projects or execute generated code.
+
+## The pattern catalog
+
+![Illustrative mobile UI concept sheets for dashboard, form, and Arabic conversation](assets/pattern-catalog.svg)
+
+*Concept diagrams with sample values for design discussion; these are not native app screenshots or compiled output.*
 
 ## Design patterns
 
