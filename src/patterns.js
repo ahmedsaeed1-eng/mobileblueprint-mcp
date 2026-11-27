@@ -56,7 +56,7 @@ export function createSpec({pattern,locale='en',theme='light',width=390,state='d
  const layout={unit:'logical pixels (dp/pt)',viewportWidth:width,contentWidth:Math.min(width-2*margin,640),margin,spacing:8,columns:width>=600&&pattern==='dashboard'&&finalState==='default'?2:1,scroll:true,safeArea:true,footer:'Use safe-area inset and avoid overlapping content.'};
  return {
    schemaVersion:1,pattern,state:finalState,locale,direction:locale==='ar'?'rtl':'ltr',theme,...copy,
-   layout,tokens:{colors:polar[theme],space:{xs:4,sm:8,md:16,lg:24,xl:32},radius:{sm:8,md:12,lg:20},type:{heading:{size:24,lineHeight:32,weight:700},body:{size:16,lineHeight:24,weight:400},label:{size:14,lineHeight:20,weight:600}},touchTarget:48},
+   layout,tokens:{colors:{...polar[theme]},space:{xs:4,sm:8,md:16,lg:24,xl:32},radius:{sm:8,md:12,lg:20},type:{heading:{size:24,lineHeight:32,weight:700},body:{size:16,lineHeight:24,weight:400},label:{size:14,lineHeight:20,weight:600}},touchTarget:48},
    components,
    accessibility:{minTouchTarget:48,focusOrder:components.filter(c=>['button','textField','switch','tabList'].includes(c.role)).map(c=>c.id),directionalSpacing:'Use leading/trailing or start/end padding; never hardcode left/right.',textScaling:'Allow text wrapping and test at 200% user font scale.',contrast:'Use text/muted on surface or background; onAccent on accent. Validate any modified palette.',labels:'Use visible labels on inputs, announced error/status messages, and descriptive names for icon-only controls.',motion:'Avoid mandatory motion; respect reduced motion and use a static progress label.'},
    states:{default:'Show available content with expected reading and focus order.',empty:'Provide brief context and a relevant next step.',loading:'Provide a textual loading status; never rely on animation alone.',error:'Use a visible nontechnical message and a clear retry affordance. Do not lose entered values.'},
@@ -64,4 +64,4 @@ export function createSpec({pattern,locale='en',theme='light',width=390,state='d
    notes:['This is an original static blueprint using illustrative content, not a pixel-exact design or validated app.','Buttons, navigation and fields describe presentation only; wire business behavior separately.','Validate the finished app with real devices and assistive technologies.']
  };
 }
-export function listPatterns(){return PATTERNS.map(id=>({id,title:text[id].title[0],description:text[id].summary[0],supportedStates:['empty','loading','error'].includes(id)?[id]:STATES}));}
+export function listPatterns(){return PATTERNS.map(id=>({id,title:text[id].title[0],description:text[id].summary[0],supportedStates:['empty','loading','error'].includes(id)?[id]:[...STATES]}));}
