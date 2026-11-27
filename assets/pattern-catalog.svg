@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 648" role="img" aria-labelledby="title desc">
+<title id="title">MobileBlueprint design catalog — dashboard, form, Arabic conversation</title><desc id="desc">Three illustrative screen layouts with callouts for hierarchy, labeled fields, and right-to-left reading direction.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#E6DECF" stroke-width="1"/></pattern></defs>
+<rect width="1080" height="648" rx="16" fill="#FFF9EE"/><rect width="1080" height="648" rx="16" fill="url(#grid)" opacity=".75"/>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<path d="M36 30h1008v588H36z" stroke="#CEBFAF" stroke-width="1.3" fill="none"/>
+<text x="56" y="65" fill="#796654" letter-spacing="2.5" font-size="13" font-weight="700">MOBILEBLUEPRINT / DESIGN PATTERN SHEETS</text>
+<text x="56" y="110" fill="#2B2547" font-size="36" font-weight="750" letter-spacing="-1">Plan your screens before building.</text>
+<text x="56" y="140" fill="#695D6F" font-size="16">Illustrative screen diagrams · 320–768 logical pixels · light / dark · English / العربية</text>
+<g transform="translate(98 176)">
+<rect width="246" height="350" rx="30" fill="#E9E3EE" stroke="#5F468C" stroke-width="2.2"/>
+<rect x="11" y="11" width="224" height="328" rx="23" fill="#F6F4FA"/>
+<rect x="85" y="20" width="76" height="7" rx="3.5" fill="#7D6999"/>
+<text x="28" y="55" fill="#665B75" font-size="11" font-weight="700">DASHBOARD</text>
+<text x="28" y="79" fill="#302744" font-size="20" font-weight="700">Overview</text>
+<text x="28" y="99" fill="#6F6478" font-size="10.5">Your workspace at a glance</text>
+<rect x="28" y="116" width="190" height="58" rx="12" fill="#E4DCF7"/><text x="40" y="137" fill="#513D83" font-size="11">Total items</text><text x="40" y="160" fill="#302744" font-size="21" font-weight="750">12</text>
+<rect x="28" y="181" width="190" height="58" rx="12" fill="#F3DED1"/><text x="40" y="202" fill="#8B5638" font-size="11">Active items</text><text x="40" y="225" fill="#4E352B" font-size="21" font-weight="750">5</text>
+<text x="28" y="260" fill="#302744" font-size="14" font-weight="700">Recent activity</text>
+<rect x="28" y="272" width="190" height="40" rx="9" fill="#FFFFFF" stroke="#C6B8DA"/><circle cx="41" cy="289" r="4" fill="#7D65B0"/><text x="52" y="289" fill="#43365C" font-size="10.5">Recent update</text><text x="52" y="300" fill="#766E82" font-size="8.5">Updated today</text>
+</g>
+<g transform="translate(417 176)">
+<rect width="246" height="350" rx="30" fill="#E9E3EE" stroke="#5F468C" stroke-width="2.2"/>
+<rect x="11" y="11" width="224" height="328" rx="23" fill="#F6F4FA"/>
+<rect x="85" y="20" width="76" height="7" rx="3.5" fill="#7D6999"/>
+<text x="28" y="55" fill="#665B75" font-size="11" font-weight="700">FORM</text>
+<text x="28" y="79" fill="#302744" font-size="20" font-weight="700">Edit details</text>
+<text x="28" y="99" fill="#6F6478" font-size="10">Review before saving.</text>
+<text x="28" y="127" fill="#302744" font-size="11" font-weight="700">Name</text>
+<rect x="28" y="135" width="190" height="43" rx="8" fill="#FFFFFF" stroke="#8E799E"/><text x="39" y="160" fill="#6F6478" font-size="11">Name</text>
+<text x="30" y="193" fill="#A4563B" font-size="10">Required</text>
+<text x="28" y="215" fill="#302744" font-size="11" font-weight="700">Description</text>
+<rect x="28" y="222" width="190" height="34" rx="8" fill="#FFFFFF" stroke="#8E799E"/><text x="39" y="244" fill="#6F6478" font-size="10">Description</text>
+<rect x="28" y="269" width="190" height="40" rx="10" fill="#5F468C"/><text x="123" y="294" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">Save changes</text>
+</g>
+<g transform="translate(736 176)">
+<rect width="246" height="350" rx="30" fill="#332B47" stroke="#645084" stroke-width="2.2"/>
+<rect x="11" y="11" width="224" height="328" rx="23" fill="#211B33"/>
+<rect x="85" y="20" width="76" height="7" rx="3.5" fill="#8473AF"/>
+<text x="218" y="55" text-anchor="end" fill="#BEB0DA" font-size="11" font-weight="700">CHAT / RTL</text>
+<text x="219" y="79" text-anchor="start" fill="#FAF5FF" font-size="20" font-weight="700" direction="rtl">المحادثة</text>
+<text x="219" y="100" text-anchor="start" fill="#BDADD5" font-size="10.7" direction="rtl">مثال على تخطيط الرسائل</text>
+<rect x="54" y="123" width="164" height="46" rx="12" fill="#483C60"/>
+<text x="204" y="151" text-anchor="start" fill="#F4EFFF" font-size="13" direction="rtl">مرحباً! هل نحن جاهزون؟</text>
+<rect x="28" y="182" width="179" height="50" rx="12" fill="#725A9A"/>
+<text x="190" y="212" text-anchor="start" fill="#FFFFFF" font-size="12" direction="rtl">نعم، لنراجع الخطوات التالية.</text>
+<rect x="28" y="267" width="190" height="42" rx="9" fill="#342948" stroke="#8C7AA9"/>
+<text x="204" y="292" text-anchor="start" fill="#C8BCE0" font-size="11" direction="rtl">اكتب رسالة</text><circle cx="43" cy="288" r="9" fill="#C6A5F4"/><path d="m47 288-8-4 2 4-2 4z" fill="#342948"/>
+</g>
+<g font-size="13" font-weight="700" fill="#463767">
+<text x="98" y="549">01 / HIERARCHY</text><text x="417" y="549">02 / LABELED INPUTS</text><text x="736" y="549">03 / RTL DIRECTION</text>
+</g>
+<g font-size="12.5" fill="#786A7D"><text x="98" y="569">Cards + recent activity</text><text x="417" y="569">Clear labels &amp; actions</text><text x="736" y="569">Directional message layout</text></g>
+<path d="M56 588H1024" stroke="#D8CABA"/>
+<text x="56" y="610" fill="#796654" font-size="13">CONCEPT DIAGRAMS, NOT NATIVE SCREENSHOTS · EXAMPLE COPY AND SAMPLE VALUES</text>
+</g></svg>
