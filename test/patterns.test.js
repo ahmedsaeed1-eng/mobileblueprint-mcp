@@ -47,3 +47,13 @@ test('static snippets represent every pattern without importing remote or execut
  else{assert.match(a.code,/export function BlueprintScreen/);assert.match(a.code,/ScrollView/);}
  }
 });
+
+test('returned token and supported-state collections do not mutate future blueprints',()=>{
+ const a=createSpec({pattern:'dashboard'});
+ const original=a.tokens.colors.accent;
+ a.tokens.colors.accent='#000000';
+ assert.equal(createSpec({pattern:'dashboard'}).tokens.colors.accent,original);
+ const patterns=listPatterns();
+ patterns[0].supportedStates.length=0;
+ assert.deepEqual(listPatterns()[0].supportedStates,['default','empty','loading','error']);
+});
