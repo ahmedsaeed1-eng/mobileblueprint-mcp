@@ -2,10 +2,10 @@
 <h1 align="center">MobileBlueprint MCP</h1>
 <p align="center"><em>A mobile design specification library, available through MCP.</em></p>
 
-**Release 0.1.0** • MIT • Node.js 20+ • 9 screen patterns  
+**Source version 0.1.0** • MIT • Node.js 20+ • 9 screen patterns  
 Flutter and React Native static starters • English / Arabic • LTR / RTL
 
-[![GitHub stars](https://img.shields.io/github/stars/ahmedsaeed1-eng/mobileblueprint-mcp?style=flat&logo=github&label=Stars)](https://github.com/ahmedsaeed1-eng/mobileblueprint-mcp/stargazers)
+[![MCP tests](https://github.com/ahmedsaeed1-eng/mobileblueprint-mcp/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/ahmedsaeed1-eng/mobileblueprint-mcp/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush) [![GitHub stars](https://img.shields.io/github/stars/ahmedsaeed1-eng/mobileblueprint-mcp?style=flat&logo=github&label=Stars)](https://github.com/ahmedsaeed1-eng/mobileblueprint-mcp/stargazers) [![MIT license](https://img.shields.io/badge/license-MIT-137b83?style=flat-square)](LICENSE) [![Node.js 20+](https://img.shields.io/badge/Node.js-20%2B-43853d?style=flat-square&logo=node.js&logoColor=white)](package.json) [![Model Context Protocol stdio](https://img.shields.io/badge/MCP-stdio-137b83?style=flat-square)](server.json)
 
 MobileBlueprint MCP is a lightweight local MCP server for developers and UI
 designers who need structured mobile screen requirements before implementing a
@@ -37,6 +37,26 @@ Every content pattern accepts default, empty, loading and error states. The
 three dedicated state patterns always use their corresponding state. All
 patterns accept light/dark themes, English/Arabic and a logical viewport
 width from 320 to 768.
+
+## Package installation
+
+Once this version is published to npm by the repository maintainer, register
+the pinned local stdio server directly with Codex:
+
+```sh
+codex mcp add mobileblueprint -- npx --yes mobileblueprint-mcp@0.1.0
+```
+
+Or install the exact release and use the installed command:
+
+```sh
+npm install -g mobileblueprint-mcp@0.1.0
+codex mcp add mobileblueprint -- mobileblueprint-mcp
+```
+
+The package metadata declares the MCP Registry identity
+`io.github.ahmedsaeed1-eng/mobileblueprint-mcp`. The official registry entry is a separate
+publication step after npm release; local stdio use does not require it.
 
 ## Quick start
 

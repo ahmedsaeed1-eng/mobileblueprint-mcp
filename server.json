@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ahmedsaeed1-eng/mobileblueprint-mcp",
+  "title": "MobileBlueprint MCP",
+  "description": "Accessible mobile UI specs and static Flutter / React Native starter components.",
+  "repository": {
+    "url": "https://github.com/ahmedsaeed1-eng/mobileblueprint-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mobileblueprint-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
