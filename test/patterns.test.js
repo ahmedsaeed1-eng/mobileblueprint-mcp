@@ -57,3 +57,12 @@ test('returned token and supported-state collections do not mutate future bluepr
  patterns[0].supportedStates.length=0;
  assert.deepEqual(listPatterns()[0].supportedStates,['default','empty','loading','error']);
 });
+
+test('Flutter dashboard metrics use runtime constraints at both preview widths',()=>{
+ for(const width of [320,768]){
+  const {code}=makeSnippet({framework:'flutter',pattern:'dashboard',width});
+  assert.match(code,/LayoutBuilder\(builder: \(context, constraints\) => constraints.maxWidth >= 480 \? Row\(/);
+  assert(Number(code.match(/BoxConstraints\(maxWidth: (\d+)\)/)[1]) >= 640);
+  assert.match(code,/: Column\(crossAxisAlignment: CrossAxisAlignment.stretch/);
+ }
+});
