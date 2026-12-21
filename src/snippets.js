@@ -12,7 +12,10 @@ function flutterWidget(c,s){
   case'toggle':return 'SwitchListTile(title: Text('+l+'), value: '+c.value+', onChanged: null)';
   case'metricGroup':{
    const cards=c.items.map(item=>'Card(child: Padding(padding: const EdgeInsets.all(16), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text('+dart(item.label)+', softWrap: true), Text('+dart(item.value)+', style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w700))])))');
-   return s.layout.columns===2?'Row(children: ['+cards.map(x=>'Expanded(child: '+x+')').join(', const SizedBox(width: 8), ')+'])':'Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: ['+cards.join(',')+'])';
+   const stacked='Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: ['+cards.join(',')+'])';
+   const sideBySide='Row(children: ['+cards.map(x=>'Expanded(child: '+x+')').join(', const SizedBox(width: 8), ')+'])';
+   // Measure render constraints, not the preview width used for the blueprint.
+   return 'LayoutBuilder(builder: (context, constraints) => constraints.maxWidth >= 480 ? '+sideBySide+' : '+stacked+')';
   }
   case'message':return 'Align(alignment: AlignmentDirectional.'+(c.direction==='outgoing'?'centerEnd':'centerStart')+', child: Card(child: Padding(padding: const EdgeInsets.all(16), child: Text('+l+'))))';
   case'state':return 'Semantics(liveRegion: true, child: Card(child: Padding(padding: const EdgeInsets.all(20), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text('+l+', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 20)), const SizedBox(height: 8), Text('+dart(c.description)+')]))))';
@@ -48,7 +51,7 @@ class BlueprintScreen extends StatelessWidget {
           body: SafeArea(
             child: Center(
               child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: ${s.layout.contentWidth+2*s.layout.margin}),
+                constraints: const BoxConstraints(maxWidth: ${s.layout.columns === 2 || s.components.some(c => c.type === 'metricGroup') ? 640 + 2*s.layout.margin : s.layout.contentWidth+2*s.layout.margin}),
                 child: ListView(
                   padding: const EdgeInsets.symmetric(horizontal: ${s.layout.margin}, vertical: 16),
                   children: [
